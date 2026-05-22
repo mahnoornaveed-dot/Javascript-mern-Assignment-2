@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Assignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>JavaScript Assignment System</h1>
+
+<div class="container">
+
+  <!-- Shopping Cart -->
+  <div class="box">
+    <h2>Shopping Cart</h2>
+
+    <input type="text" id="productName" placeholder="Product Name">
+    <input type="number" id="productqty" placeholder="Product Quantity">
+
+    <button onclick="addToCart()">Add To Cart</button>
+
+    <ul id="cartList"></ul>
+
+    <h3 id="total"></h3>
+  </div>
+
+  <!-- Student Result -->
+  <div class="box">
+    <h2>Student Result</h2>
+
+    <input type="text" id="studentName" placeholder="Student Name">
+    <input type="number" id="eng" placeholder="English Marks">
+      <input type="number" id="urd" placeholder="Urdu Marks">
+      <input type="number" id="math" placeholder="Math Marks">
+
+    <button onclick="checkResult()">Check Result</button>
+
+    <p id="result"></p>
+  </div>
+
+  <!-- City Search -->
+  <div class="box">
+    <h2>City Search</h2>
+
+    <input type="text" id="cityInput" placeholder="Enter City">
+
+    <button onclick="searchCity()">Search</button>
+
+    <p id="cityResult"></p>
+  </div>
+
+  <!-- Array Operations -->
+  <div class="box">
+    <h2>Array Operations</h2>
+
+    <button onclick="showArray()">Show Array</button>
+    <button onclick="addItem()">Push Item</button>
+    <button onclick="removeItem()">Pop Item</button>
+
+    <p id="arrayOutput"></p>
+  </div>
+
+  <!-- Product Search -->
+  <div class="box">
+    <h2>Product Search & Index</h2>
+
+    <input type="text" id="searchProduct" placeholder="Search Product">
+
+    <button onclick="findProduct()">Find</button>
+
+    <p id="productResult"></p>
+  </div>
+
+</div>
+
+<script src="javascript/cart.js"></script>
+</body>
+</html>
